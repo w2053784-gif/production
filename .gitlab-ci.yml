@@ -2,7 +2,7 @@ pages:
   stage: deploy
   script:
     - mkdir -p public
-    - rsync -a --exclude='public' --exclude='.git' ./ public/
+    - for item in * .*; do [ "$item" = "." ] || [ "$item" = ".." ] || [ "$item" = "public" ] || [ "$item" = ".git" ] || cp -r "$item" public/; done
   artifacts:
     paths:
       - public
