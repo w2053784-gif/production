@@ -1,0 +1,229 @@
+/* ─── Neon Variables ─────────────────────────── */
+:root {
+    --neon-gold:    #e8b86a;
+    --neon-caramel: #d4a054;
+    --neon-amber:   #f0c060;
+    --neon-warm:    #f5d080;
+    --neon-rose:    #e8a0a0;
+    --neon-glow-sm: 0 0 8px rgba(212, 160, 84, 0.4);
+    --neon-glow-md: 0 0 20px rgba(212, 160, 84, 0.3), 0 0 40px rgba(212, 160, 84, 0.1);
+    --neon-glow-lg: 0 0 15px rgba(232, 184, 106, 0.5), 0 0 35px rgba(232, 184, 106, 0.25), 0 0 60px rgba(232, 184, 106, 0.1);
+    --neon-glow-xl: 0 0 20px rgba(232, 184, 106, 0.6), 0 0 50px rgba(232, 184, 106, 0.3), 0 0 80px rgba(232, 184, 106, 0.15), 0 0 120px rgba(232, 184, 106, 0.05);
+}
+
+[data-theme="dark"] {
+    --neon-gold:    #f0c878;
+    --neon-caramel: #e8b86a;
+    --neon-amber:   #ffd080;
+    --neon-warm:    #ffe0a0;
+    --neon-rose:    #f0b0b0;
+    --neon-glow-sm: 0 0 10px rgba(240, 200, 120, 0.5);
+    --neon-glow-md: 0 0 25px rgba(240, 200, 120, 0.4), 0 0 50px rgba(240, 200, 120, 0.15);
+    --neon-glow-lg: 0 0 20px rgba(240, 200, 120, 0.6), 0 0 45px rgba(240, 200, 120, 0.3), 0 0 80px rgba(240, 200, 120, 0.12);
+    --neon-glow-xl: 0 0 25px rgba(240, 200, 120, 0.7), 0 0 60px rgba(240, 200, 120, 0.35), 0 0 100px rgba(240, 200, 120, 0.18), 0 0 150px rgba(240, 200, 120, 0.06);
+}
+
+/* ─── Neon Background Orbs ───────────────────── */
+.neon-bg {
+    position: fixed; inset: 0;
+    pointer-events: none; z-index: -1;
+    overflow: hidden;
+}
+.neon-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.08;
+}
+.neon-orb-1 {
+    width: 500px; height: 500px;
+    background: var(--neon-gold);
+    top: -10%; right: -5%;
+    animation: orbFloat1 18s ease-in-out infinite alternate;
+}
+.neon-orb-2 {
+    width: 400px; height: 400px;
+    background: var(--neon-rose);
+    bottom: 10%; left: -8%;
+    animation: orbFloat2 14s ease-in-out infinite alternate;
+}
+.neon-orb-3 {
+    width: 300px; height: 300px;
+    background: var(--neon-amber);
+    top: 40%; left: 50%;
+    animation: orbFloat3 20s ease-in-out infinite alternate;
+}
+@keyframes orbFloat1 { to { transform: translate(-60px, 40px) scale(1.15); } }
+@keyframes orbFloat2 { to { transform: translate(50px, -50px) scale(1.1); } }
+@keyframes orbFloat3 { to { transform: translate(-40px, -30px) scale(1.2); } }
+
+[data-theme="dark"] .neon-orb { opacity: 0.12; }
+
+/* ─── Neon Hero ──────────────────────────────── */
+.games-hero {
+    min-height: 100svh; min-height: 100vh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+    padding: calc(var(--nav-h) + var(--safe-top) + 36px) clamp(16px,5vw,32px) 64px;
+    position: relative; overflow: hidden;
+    background: var(--cream);
+    transition: background var(--transition);
+}
+
+.neon-title {
+    position: relative;
+    text-shadow: var(--neon-glow-md);
+    animation: neonPulse 3s ease-in-out infinite;
+}
+.neon-title em {
+    color: var(--neon-gold) !important;
+    text-shadow: var(--neon-glow-lg);
+}
+
+.neon-line {
+    background: linear-gradient(to right, var(--neon-caramel), var(--neon-amber), var(--neon-caramel));
+    background-size: 200% 100%;
+    animation: lineShimmer 3s ease-in-out infinite;
+    box-shadow: var(--neon-glow-sm);
+    height: 2px;
+}
+
+@keyframes neonPulse {
+    0%, 100% { text-shadow: var(--neon-glow-md); }
+    50%      { text-shadow: var(--neon-glow-lg); }
+}
+@keyframes lineShimmer {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ─── Neon Section Head ──────────────────────── */
+.neon-eyebrow {
+    text-shadow: var(--neon-glow-sm);
+}
+.neon-subtitle {
+    text-shadow: var(--neon-glow-md);
+}
+.neon-subtitle em {
+    color: var(--neon-gold) !important;
+    text-shadow: var(--neon-glow-lg);
+}
+.neon-rule {
+    background: var(--neon-gold) !important;
+    box-shadow: var(--neon-glow-sm);
+    height: 2px;
+}
+
+/* ─── Neon Cards ─────────────────────────────── */
+.neon-card {
+    border-color: rgba(212, 160, 84, 0.25);
+    box-shadow: var(--neon-glow-sm);
+    transition:
+        transform var(--transition),
+        box-shadow 0.5s ease,
+        border-color 0.5s ease,
+        background var(--transition),
+        opacity 0.42s ease;
+}
+
+.neon-card.visible {
+    animation: cardNeonIn 0.6s ease forwards;
+}
+
+.neon-card::before {
+    opacity: 0;
+    background: linear-gradient(135deg, var(--neon-gold), var(--neon-amber), transparent 70%);
+    border-radius: inherit;
+    transition: opacity 0.5s ease;
+}
+
+@media (hover: hover) {
+    .neon-card:hover {
+        transform: translateY(-6px) scale(1.01);
+        box-shadow: var(--neon-glow-xl);
+        border-color: var(--neon-gold);
+    }
+    .neon-card:hover::before {
+        opacity: 0.06;
+    }
+}
+
+/* Featured neon card — pulsing border */
+.neon-card.card-featured {
+    border-color: rgba(232, 184, 106, 0.35);
+    animation: featuredPulse 3s ease-in-out infinite;
+    animation-play-state: paused;
+}
+.neon-card.card-featured.visible {
+    animation: cardNeonIn 0.6s ease forwards, featuredPulse 3s ease-in-out 0.6s infinite;
+}
+.neon-card.card-featured .feat-badge {
+    background: rgba(232, 184, 106, 0.2) !important;
+    color: var(--neon-gold) !important;
+    text-shadow: var(--neon-glow-sm);
+}
+
+@keyframes cardNeonIn {
+    0%   { opacity: 0; transform: translateY(30px) scale(0.97); box-shadow: none; }
+    100% { opacity: 1; transform: translateY(0) scale(1); box-shadow: var(--neon-glow-sm); }
+}
+@keyframes featuredPulse {
+    0%, 100% { box-shadow: var(--neon-glow-md); border-color: rgba(232, 184, 106, 0.3); }
+    50%      { box-shadow: var(--neon-glow-xl); border-color: rgba(232, 184, 106, 0.6); }
+}
+
+/* ─── Neon Card Meta ─────────────────────────── */
+.neon-card .card-meta {
+    border-top-color: rgba(212, 160, 84, 0.2);
+    color: var(--neon-caramel);
+}
+.neon-card.card-featured .card-meta {
+    border-top-color: rgba(255, 255, 255, 0.1);
+    color: var(--neon-warm);
+}
+
+/* ─── Mouse Glow (JS-driven) ─────────────────── */
+.neon-card .card-glow {
+    position: absolute;
+    width: 250px; height: 250px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232, 184, 106, 0.12), transparent 70%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 0;
+    transform: translate(-50%, -50%);
+}
+.neon-card:hover .card-glow {
+    opacity: 1;
+}
+
+/* ─── Games Grid Overrides ───────────────────── */
+#games-grid {
+    position: relative;
+    z-index: 1;
+}
+.games-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+}
+
+/* ─── Responsive ─────────────────────────────── */
+@media (max-width: 768px) {
+    .games-grid { grid-template-columns: repeat(2, 1fr); }
+    .neon-orb-1 { width: 300px; height: 300px; }
+    .neon-orb-2 { width: 250px; height: 250px; }
+    .neon-orb-3 { width: 200px; height: 200px; }
+}
+@media (max-width: 480px) {
+    .games-grid { grid-template-columns: 1fr; }
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    .neon-title { animation: none !important; }
+    .neon-line  { animation: none !important; }
+    .neon-orb   { animation: none !important; }
+    .neon-card.card-featured { animation: none !important; box-shadow: var(--neon-glow-md); }
+    .neon-card.visible { animation: none !important; opacity: 1 !important; transform: none !important; }
+}

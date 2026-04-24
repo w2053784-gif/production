@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Game Board — Brûlée Artisan Café</title>
+  <meta name="description" content="Board games at Brûlée — Chess, Catan, Codenames, Ticket to Ride, Scrabble, Jenga. Play while you sip.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/games.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Desktop Nav -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Brûlée<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html#coffee"   class="nav-link">☕ Coffee</a></li>
+        <li><a href="index.html#cold"     class="nav-link">🧋 Cold Drinks</a></li>
+        <li><a href="index.html#desserts" class="nav-link">🍮 Desserts</a></li>
+        <li><a href="index.html#snacks"   class="nav-link">🥐 Snacks</a></li>
+        <li><a href="index.html#food"     class="nav-link">🍔 Food</a></li>
+        <li><a href="games.html"          class="nav-link active">🎲 Games</a></li>
+      </ul>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark/light mode">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Mobile Bottom Nav -->
+  <nav id="mobileNav" aria-label="Navigation">
+    <div class="mob-nav-inner">
+      <a href="index.html#coffee" class="mob-nav-item mob-link"><span class="mob-icon">☕</span>Coffee</a>
+      <a href="index.html#food"   class="mob-nav-item mob-link"><span class="mob-icon">🍔</span>Food</a>
+      <a href="games.html"        class="mob-nav-item mob-link active"><span class="mob-icon">🎲</span>Games</a>
+    </div>
+  </nav>
+
+  <!-- Neon Background Orbs -->
+  <div class="neon-bg" aria-hidden="true">
+    <div class="neon-orb neon-orb-1"></div>
+    <div class="neon-orb neon-orb-2"></div>
+    <div class="neon-orb neon-orb-3"></div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="games-hero" id="hero">
+      <div class="hero-blob"></div>
+      <div class="hero-blob"></div>
+      <p class="hero-eyebrow">Play &amp; Stay</p>
+      <h1 class="neon-title">Game <em>Board</em></h1>
+      <div class="hero-line neon-line"></div>
+      <p class="hero-tagline">Grab a coffee, pick a game, and make every gathering unforgettable.</p>
+      <a href="#games-grid" class="hero-cta">Choose Your Game ↓</a>
+    </section>
+
+    <!-- Games Grid -->
+    <section id="games-grid">
+      <div class="menu-wrap">
+        <div class="section-head">
+          <span class="section-eyebrow neon-eyebrow">🎲 Available Now</span>
+          <h2 class="section-title neon-subtitle">Pick a <em>Game</em></h2>
+          <div class="section-rule neon-rule"><span class="section-rule-dot"></span></div>
+        </div>
+        <div class="grid games-grid">
+          <div class="card card-featured neon-card">
+            <div class="feat-left">
+              <span class="feat-badge neon-badge">⭐ Most Popular</span>
+              <div class="card-name">Codenames</div>
+              <div class="card-desc">The ultimate party word game. Split into two teams and race to uncover your agents using only one-word clues. Fast, loud, and endlessly replayable.</div>
+              <div class="card-meta"><span>👥 4–8 players</span><span>⏱ 15–30 min</span></div>
+            </div>
+            <div class="feat-icon">🎲</div>
+          </div>
+          <div class="card neon-card">
+            <div class="card-icon">♟️</div>
+            <div class="card-name">Chess</div>
+            <div class="card-desc">The timeless classic. We keep a beautiful wooden set ready — challenge a friend or ask our staff for a game.</div>
+            <div class="card-meta"><span>👥 2 players</span><span>⏱ 15–60 min</span></div>
+          </div>
+          <div class="card neon-card">
+            <div class="card-icon">🏝️</div>
+            <div class="card-name">Catan</div>
+            <div class="card-desc">Trade, build, and settle the island. Negotiate with friends, collect resources, and race to 10 victory points.</div>
+            <div class="card-meta"><span>👥 3–4 players</span><span>⏱ 60–90 min</span></div>
+          </div>
+          <div class="card neon-card">
+            <div class="card-icon">🚂</div>
+            <div class="card-name">Ticket to Ride</div>
+            <div class="card-desc">Claim railway routes across the map. Easy to learn, surprisingly strategic — perfect over coffee.</div>
+            <div class="card-meta"><span>👥 2–5 players</span><span>⏱ 30–60 min</span></div>
+          </div>
+          <div class="card neon-card">
+            <div class="card-icon">📝</div>
+            <div class="card-name">Scrabble</div>
+            <div class="card-desc">Build words, score points, prove your vocabulary. A quiet classic that pairs perfectly with a latte.</div>
+            <div class="card-meta"><span>👥 2–4 players</span><span>⏱ 30–90 min</span></div>
+          </div>
+          <div class="card neon-card">
+            <div class="card-icon">🧱</div>
+            <div class="card-name">Jenga</div>
+            <div class="card-desc">Pull blocks, stack them on top, and try not to be the one who topples the tower. Pure nerve.</div>
+            <div class="card-meta"><span>👥 1–8 players</span><span>⏱ 10–20 min</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">Brûlée.</div>
+    <p>Open every day · 7:30 am – 8:00 pm</p>
+    <p class="footer-contact">12 Rue du Marché, Rotterdam · hello@brulee.cafe</p>
+    <div class="footer-links">
+      <a href="index.html#coffee">Coffee</a>
+      <a href="index.html#cold">Cold Drinks</a>
+      <a href="index.html#desserts">Desserts</a>
+      <a href="index.html#snacks">Snacks</a>
+      <a href="index.html#food">Food</a>
+      <a href="games.html">Games</a>
+    </div>
+    <p class="footer-copy">© 2026 Brûlée Artisan Café. All rights reserved.</p>
+  </footer>
+
+<script src="js/main.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>

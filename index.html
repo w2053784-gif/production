@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Brûlée — Artisan Café</title>
+  <meta name="description" content="Brûlée Artisan Café — handcrafted coffee, cold drinks, desserts and light bites in Rotterdam. Slow mornings, rich flavours, moments worth savouring.">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Desktop Nav -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Brûlée<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#coffee"   class="nav-link">☕ Coffee</a></li>
+        <li><a href="#cold"     class="nav-link">🧋 Cold Drinks</a></li>
+        <li><a href="#desserts" class="nav-link">🍮 Desserts</a></li>
+        <li><a href="#snacks"   class="nav-link">🥐 Snacks</a></li>
+        <li><a href="#food"     class="nav-link">🍔 Food</a></li>
+        <li><a href="games.html" class="nav-link">🎲 Games</a></li>
+      </ul>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark/light mode">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Mobile Bottom Nav -->
+  <nav id="mobileNav" aria-label="Navigation">
+    <div class="mob-nav-inner">
+      <a href="#coffee"   class="mob-nav-item mob-link"><span class="mob-icon">☕</span>Coffee</a>
+      <a href="#cold"     class="mob-nav-item mob-link"><span class="mob-icon">🧋</span>Cold</a>
+      <a href="#desserts" class="mob-nav-item mob-link"><span class="mob-icon">🍮</span>Desserts</a>
+      <a href="#snacks"   class="mob-nav-item mob-link"><span class="mob-icon">🥐</span>Snacks</a>
+      <a href="#food"     class="mob-nav-item mob-link"><span class="mob-icon">🍔</span>Food</a>
+      <a href="games.html" class="mob-nav-item mob-link"><span class="mob-icon">🎲</span>Games</a>
+    </div>
+  </nav>
+
+  <main>
+  <section class="hero" id="hero">
+    <div class="hero-blob"></div>
+    <div class="hero-blob"></div>
+    <p class="hero-eyebrow">Artisan Café · Est. 2019</p>
+    <h1>Brûlée<em>.</em></h1>
+    <div class="hero-line"></div>
+    <p class="hero-tagline">Slow mornings, rich flavours, and moments worth savouring.</p>
+    <a href="#coffee" class="hero-cta">Explore the Menu ↓</a>
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── Coffee ───────────────────────────────── -->
+  <section id="coffee">
+    <div class="menu-wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">☕ Hot &amp; Bold</span>
+        <h2 class="section-title">The <em>Coffee</em> Bar</h2>
+        <div class="section-rule"><span class="section-rule-dot"></span></div>
+      </div>
+      <div class="grid">
+        <div class="card card-featured">
+          <div class="feat-left">
+            <span class="feat-badge">✦ Signature</span>
+            <div class="card-name">Brûlée Espresso</div>
+            <div class="card-desc">Our house blend — honey-processed Ethiopian beans pulled as a tight ristretto, finished with a caramelised sugar crust and a whisper of orange zest. The one to start with.</div>
+            <div class="card-footer"><span class="card-price">€5.50</span><span class="card-tag">Espresso</span></div>
+          </div>
+          <div class="feat-icon">☕</div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🫧</div>
+          <div class="card-name">Velvet Flat White</div>
+          <div class="card-desc">Double ristretto with steamed whole milk microfoam. Silky, strong, and perfect.</div>
+          <div class="card-footer"><span class="card-price">€4.20</span><span class="card-tag">Milk-based</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍫</div>
+          <div class="card-name">Dark Mocha</div>
+          <div class="card-desc">70% cacao syrup, double espresso, and oat milk foam dusted with single-origin cocoa.</div>
+          <div class="card-footer"><span class="card-price">€5.00</span><span class="card-tag">Specialty</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">☁️</div>
+          <div class="card-name">Cloud Cortado</div>
+          <div class="card-desc">Equal parts espresso and warm milk — clean, direct, deeply satisfying for purists.</div>
+          <div class="card-footer"><span class="card-price">€3.80</span><span class="card-tag">Classic</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌿</div>
+          <div class="card-name">Matcha Latte</div>
+          <div class="card-desc">Ceremonial-grade Japanese matcha whisked smooth, topped with steamed oat or almond milk.</div>
+          <div class="card-footer"><span class="card-price">€4.80</span><span class="card-tag">Non-coffee</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🫗</div>
+          <div class="card-name">Long Black</div>
+          <div class="card-desc">Hot water over a double ristretto shot — preserving the crema for a clean, bold cup.</div>
+          <div class="card-footer"><span class="card-price">€3.50</span><span class="card-tag">Classic</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Cold Drinks ──────────────────────────── -->
+  <section id="cold" class="section-alt">
+    <div class="menu-wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">🧋 Chilled &amp; Refreshing</span>
+        <h2 class="section-title">Cold <em>Drinks</em></h2>
+        <div class="section-rule"><span class="section-rule-dot"></span></div>
+      </div>
+      <div class="grid">
+        <div class="card card-featured">
+          <div class="feat-left">
+            <span class="feat-badge">⭐ Fan Favourite</span>
+            <div class="card-name">Cold Brew Tonic</div>
+            <div class="card-desc">18-hour cold-steeped coffee over ice and premium tonic water. Bitter, bright, and thoroughly addictive — especially on a warm afternoon.</div>
+            <div class="card-footer"><span class="card-price">€5.50</span><span class="card-tag">Signature</span></div>
+          </div>
+          <div class="feat-icon">🧊</div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥛</div>
+          <div class="card-name">Salted Caramel Shake</div>
+          <div class="card-desc">Blended cold brew, Madagascar vanilla ice cream, house caramel, and a pinch of fleur de sel.</div>
+          <div class="card-footer"><span class="card-price">€6.20</span><span class="card-tag">Indulgent</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍵</div>
+          <div class="card-name">Iced Hojicha</div>
+          <div class="card-desc">Roasted Japanese green tea served over ice with a drizzle of condensed milk.</div>
+          <div class="card-footer"><span class="card-price">€4.50</span><span class="card-tag">Tea-based</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍋</div>
+          <div class="card-name">Yuzu Lemonade</div>
+          <div class="card-desc">Fresh-pressed lemon with yuzu juice, honey, and sparkling water. A citrus revelation.</div>
+          <div class="card-footer"><span class="card-price">€4.00</span><span class="card-tag">Refresher</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🫐</div>
+          <div class="card-name">Blueberry Cloud</div>
+          <div class="card-desc">Blueberry compote, sparkling water, and whipped coconut cream — light, fruity, beautiful.</div>
+          <div class="card-footer"><span class="card-price">€4.80</span><span class="card-tag">Fruity</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌸</div>
+          <div class="card-name">Rose &amp; Cardamom Tea</div>
+          <div class="card-desc">Black tea steeped with dried rose petals and green cardamom, served cold with raw honey.</div>
+          <div class="card-footer"><span class="card-price">€4.20</span><span class="card-tag">Floral</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Desserts ─────────────────────────────── -->
+  <section id="desserts">
+    <div class="menu-wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">🍮 Sweet &amp; Indulgent</span>
+        <h2 class="section-title"><em>Desserts</em></h2>
+        <div class="section-rule"><span class="section-rule-dot"></span></div>
+      </div>
+      <div class="grid">
+        <div class="card card-featured">
+          <div class="feat-left">
+            <span class="feat-badge">🏆 Best Seller</span>
+            <div class="card-name">Classic Crème Brûlée</div>
+            <div class="card-desc">The dish that named us. Madagascar vanilla bean custard, torched brown sugar crust, served warm with a dusting of sea salt and a sprig of thyme. You will order it twice.</div>
+            <div class="card-footer"><span class="card-price">€7.50</span><span class="card-tag">Signature</span></div>
+          </div>
+          <div class="feat-icon">🍮</div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍰</div>
+          <div class="card-name">Tahini Cheesecake</div>
+          <div class="card-desc">No-bake cream cheese and tahini filling on a buckwheat-date base, finished with black sesame brittle.</div>
+          <div class="card-footer"><span class="card-price">€6.80</span><span class="card-tag">Baked</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍫</div>
+          <div class="card-name">Molten Lava Cake</div>
+          <div class="card-desc">70% dark chocolate with a molten centre, served with crème fraîche and candied hazelnuts.</div>
+          <div class="card-footer"><span class="card-price">€6.50</span><span class="card-tag">Warm</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧁</div>
+          <div class="card-name">Brown Butter Financier</div>
+          <div class="card-desc">Almond flour, beurre noisette, and a raspberry centre. Small, perfect, devastatingly good.</div>
+          <div class="card-footer"><span class="card-price">€3.80</span><span class="card-tag">Pastry</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍨</div>
+          <div class="card-name">Affogato</div>
+          <div class="card-desc">Single scoop of vanilla gelato drowned in a fresh double ristretto. Dessert and coffee in one.</div>
+          <div class="card-footer"><span class="card-price">€5.50</span><span class="card-tag">Coffee+Sweet</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍪</div>
+          <div class="card-name">Browned Butter Cookie</div>
+          <div class="card-desc">Thick, chewy beurre noisette cookie with dark chocolate chunks and a flaky salt finish.</div>
+          <div class="card-footer"><span class="card-price">€3.20</span><span class="card-tag">Bakery</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Snacks ────────────────────────────────── -->
+  <section id="snacks" class="section-alt">
+    <div class="menu-wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">🥐 Light &amp; Savoury</span>
+        <h2 class="section-title"><em>Snacks</em></h2>
+        <div class="section-rule"><span class="section-rule-dot"></span></div>
+      </div>
+      <div class="grid">
+        <div class="card card-featured">
+          <div class="feat-left">
+            <span class="feat-badge">🥐 Morning Must</span>
+            <div class="card-name">Gruyère Croque Monsieur</div>
+            <div class="card-desc">Toasted sourdough with aged Gruyère, Dijon béchamel, and hand-sliced ham. Gratinéed until golden. The perfect companion to your morning flat white.</div>
+            <div class="card-footer"><span class="card-price">€7.50</span><span class="card-tag">Savoury</span></div>
+          </div>
+          <div class="feat-icon">🧀</div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥐</div>
+          <div class="card-name">Butter Croissant</div>
+          <div class="card-desc">Laminated with French AOP butter, baked daily, served warm. Flaky. Buttery. Unapologetic.</div>
+          <div class="card-footer"><span class="card-price">€3.20</span><span class="card-tag">Baked fresh</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥑</div>
+          <div class="card-name">Avocado Toast</div>
+          <div class="card-desc">Smashed avocado on seeded rye, pickled chilli, roasted cherry tomatoes, and za'atar.</div>
+          <div class="card-footer"><span class="card-price">€8.00</span><span class="card-tag">All-day</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍳</div>
+          <div class="card-name">Soft Scrambled Eggs</div>
+          <div class="card-desc">Farm eggs, crème fraîche, chives, and smoked salmon on toasted brioche. Weekend ritual.</div>
+          <div class="card-footer"><span class="card-price">€9.50</span><span class="card-tag">Breakfast</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥜</div>
+          <div class="card-name">Almond &amp; Date Bar</div>
+          <div class="card-desc">Pressed dates, toasted almonds, dark chocolate drizzle, and a touch of cardamom. Grab and go.</div>
+          <div class="card-footer"><span class="card-price">€3.50</span><span class="card-tag">Snack</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🫙</div>
+          <div class="card-name">Yoghurt &amp; Granola</div>
+          <div class="card-desc">Thick Greek yoghurt, house-roasted honey-oat granola, and seasonal fruit compote.</div>
+          <div class="card-footer"><span class="card-price">€5.80</span><span class="card-tag">Light</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Food ──────────────────────────────────── -->
+  <section id="food">
+    <div class="menu-wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">🍔 Hearty &amp; Fresh</span>
+        <h2 class="section-title">The <em>Kitchen</em></h2>
+        <div class="section-rule"><span class="section-rule-dot"></span></div>
+      </div>
+      <div class="grid">
+        <div class="card card-featured">
+          <div class="feat-left">
+            <span class="feat-badge">✦ Signature</span>
+            <div class="card-name">Truffle Wagyu Burger</div>
+            <div class="card-desc">Wagyu beef patty, aged Gruyère, caramelised onions, wild mushroom truffle aioli, and hand-cut chips. Our pride on a brioche bun.</div>
+            <div class="card-footer"><span class="card-price">€14.50</span><span class="card-tag">Main</span></div>
+          </div>
+          <div class="feat-icon">🍔</div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧀</div>
+          <div class="card-name">Loaded Nachos</div>
+          <div class="card-desc">Tortilla chips piled with melted cheddar, jalapeños, pico de gallo, sour cream, and house guacamole.</div>
+          <div class="card-footer"><span class="card-price">€9.00</span><span class="card-tag">Sharing</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍗</div>
+          <div class="card-name">Smoky Chicken Wings</div>
+          <div class="card-desc">Crispy wings tossed in our smoky chipotle glaze, served with blue cheese dip and celery sticks.</div>
+          <div class="card-footer"><span class="card-price">€10.50</span><span class="card-tag">Bar Classic</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍟</div>
+          <div class="card-name">Truffle Parmesan Fries</div>
+          <div class="card-desc">Triple-cooked fries with truffle oil, shaved Parmesan, and fresh rosemary. Dangerously addictive.</div>
+          <div class="card-footer"><span class="card-price">€7.50</span><span class="card-tag">Side</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍅</div>
+          <div class="card-name">Bruschetta Trio</div>
+          <div class="card-desc">Three toasted ciabatta slices: tomato &amp; basil, whipped ricotta &amp; honey, and mushroom &amp; thyme.</div>
+          <div class="card-footer"><span class="card-price">€8.50</span><span class="card-tag">Starter</span></div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌯</div>
+          <div class="card-name">Chicken Quesadilla</div>
+          <div class="card-desc">Grilled flour tortilla with shredded chicken, pepper jack, roasted peppers, and chipotle sour cream.</div>
+          <div class="card-footer"><span class="card-price">€9.80</span><span class="card-tag">Classic</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">Brûlée.</div>
+    <p>Open every day · 7:30 am – 8:00 pm</p>
+    <p class="footer-contact">12 Rue du Marché, Rotterdam · hello@brulee.cafe</p>
+    <div class="footer-links">
+      <a href="#coffee">Coffee</a>
+      <a href="#cold">Cold Drinks</a>
+      <a href="#desserts">Desserts</a>
+      <a href="#snacks">Snacks</a>
+      <a href="#food">Food</a>
+      <a href="games.html">Games</a>
+    </div>
+    <p class="footer-copy">© 2026 Brûlée Artisan Café. All rights reserved.</p>
+  </footer>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
