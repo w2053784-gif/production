@@ -2,7 +2,7 @@ pages:
   stage: deploy
   script:
     - mkdir -p public
-    - find . -maxdepth 1 -not -name '.' -not -name 'public' -not -name '.git' -exec cp -r {} public/
+    - rsync -a --exclude='public' --exclude='.git' ./ public/
   artifacts:
     paths:
       - public
